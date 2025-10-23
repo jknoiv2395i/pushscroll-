@@ -1,0 +1,1338 @@
+{
+  "project": {
+    "name": "Pushscroll - Screen Time Gym",
+    "version": "1.0.0",
+    "platform": "Flutter",
+    "description": "A gamified fitness app that converts phone addiction into healthy exercise habits by requiring users to perform physical exercises to unlock screen time",
+    "tagline": "One Exercise Rep = One Minute of App Access"
+  },
+  "core_concept": {
+    "problem": "Phone addiction and excessive screen time",
+    "solution": "Require physical exercise to earn app access time",
+    "mechanism": "AI-powered exercise detection trades reps for screen time minutes",
+    "psychology": "Replace bad habits with healthy ones through positive reinforcement"
+  },
+  "features": {
+    "onboarding": {
+      "screens": [
+        {
+          "id": "subscription_intro",
+          "type": "pricing",
+          "elements": [
+            "7-day free trial banner",
+            "Timeline (Today, In 6 Days, In 7 Days)",
+            "Monthly plan (₹990/mo)",
+            "Yearly plan (₹241.66/mo - ₹2,900/year)",
+            "Feature list",
+            "Start trial button"
+          ],
+          "design": {
+            "background": "dark_blue_gradient",
+            "accent_color": "#0080FF",
+            "components": ["timeline_icons", "plan_cards", "cta_button"]
+          }
+        },
+        {
+          "id": "journey_visualization",
+          "type": "motivation",
+          "elements": [
+            "5-star rating badge (4.7)",
+            "Progress graph (Conventional vs Pushscroll)",
+            "Benefits list with icons",
+            "Join Pushscroll button"
+          ],
+          "benefits": [
+            "Exercise multiple times per day",
+            "Do work, not mindless scrolling",
+            "Feel 30% more fulfilled",
+            "Develop habits to save 30d this year"
+          ]
+        },
+        {
+          "id": "calculating_personalized_plan",
+          "type": "loading",
+          "stages": [
+            {
+              "progress": 25,
+              "message": "Understanding responses",
+              "icon": "magnifying_glass_chart"
+            },
+            {
+              "progress": 46,
+              "message": "Comparing data",
+              "icon": "handshake"
+            },
+            {
+              "progress": 80,
+              "message": "Creating personalized plan",
+              "icon": "tools"
+            }
+          ],
+          "design": {
+            "background": "starfield_gradient",
+            "animation": "circular_progress",
+            "duration_ms": 3000
+          }
+        },
+        {
+          "id": "one_time_offer",
+          "type": "modal",
+          "elements": [
+            "Close button (top right)",
+            "80% OFF FOREVER badge",
+            "Mountain background illustration",
+            "Urgency text: 'This offer won't be here once you close it!'",
+            "Plan details: Yearly 12mo - ₹2,400.00",
+            "START FREE TRIAL button"
+          ],
+          "design": {
+            "background": "mountain_gradient",
+            "overlay": true,
+            "dismissible": true
+          }
+        },
+        {
+          "id": "authentication",
+          "type": "signup",
+          "elements": [
+            "Exercise silhouette illustration",
+            "Continue with Google button",
+            "Continue with Email button",
+            "Skip button",
+            "Tagline: 'See the custom plan we've built for you'"
+          ]
+        },
+        {
+          "id": "rating_request",
+          "type": "social_proof",
+          "elements": [
+            "5-star rating display with laurels",
+            "User avatars carousel",
+            "User count: '+1000s Pushscroll users'",
+            "Testimonial card with review",
+            "Pagination dots",
+            "Next button"
+          ],
+          "testimonial_example": {
+            "user": "Devi J.",
+            "handle": "@Devi_jones999",
+            "rating": 5,
+            "text": "If you want to improve yourself and your body, this is the app for you. The way you have to earn your screen time is really fun 10/10 app."
+          }
+        },
+        {
+          "id": "permissions_setup",
+          "type": "permissions",
+          "title": "Grant access to the remaining permissions",
+          "subtitle": "Pushscroll requires 2 more permissions to work",
+          "permissions": [
+            {
+              "name": "Disable battery optimizations",
+              "description": "We use it to limit your screen time.",
+              "icon": "battery",
+              "required": true
+            },
+            {
+              "name": "Autostart",
+              "description": "Vivo disables it by default. Enable Pushscroll so that it works after rebooting.",
+              "icon": "autostart",
+              "required": true,
+              "device_specific": true
+            }
+          ]
+        },
+        {
+          "id": "app_selection",
+          "type": "configuration",
+          "title": "Select your most distracting apps",
+          "subtitle": "You can always change this later in the App's settings.",
+          "header_badge": "Pushscroll is restricting 1 app",
+          "apps": [
+            {
+              "name": "Free Fire MAX",
+              "package": "com.dts.freefiremax",
+              "daily_average": "1h 32 min",
+              "icon": "freefiremax_icon",
+              "selected": false
+            },
+            {
+              "name": "Instagram",
+              "package": "com.instagram.android",
+              "daily_average": "1h 19 min",
+              "icon": "instagram_icon",
+              "selected": true
+            },
+            {
+              "name": "YouTube",
+              "package": "com.google.android.youtube",
+              "daily_average": "50 min",
+              "icon": "youtube_icon",
+              "selected": false
+            },
+            {
+              "name": "WhatsApp",
+              "package": "com.whatsapp",
+              "daily_average": "9 min",
+              "icon": "whatsapp_icon",
+              "selected": false
+            },
+            {
+              "name": "Camera",
+              "package": "com.android.camera",
+              "daily_average": "4 min",
+              "icon": "camera_icon",
+              "selected": false
+            },
+            {
+              "name": "Browser",
+              "package": "com.android.browser",
+              "daily_average": "4 min",
+              "icon": "browser_icon",
+              "selected": false
+            },
+            {
+              "name": "Sheets",
+              "package": "com.google.android.apps.docs.editors.sheets",
+              "daily_average": "4 min",
+              "icon": "sheets_icon",
+              "selected": false
+            },
+            {
+              "name": "Google",
+              "package": "com.google.android.googlequicksearchbox",
+              "daily_average": "3 min",
+              "icon": "google_icon",
+              "selected": false
+            }
+          ],
+          "button": "Select Apps"
+        },
+        {
+          "id": "questionnaire_attempts",
+          "type": "survey",
+          "progress": 0.75,
+          "question": "What have you already tried?",
+          "context": "You said these apps make you empty or hollow, so I'd like to ask:",
+          "options": [
+            {
+              "id": "nothing",
+              "label": "Nothing yet",
+              "icon": "circle_slash"
+            },
+            {
+              "id": "screen_limiters",
+              "label": "Screen time limiters",
+              "icon": "timer"
+            },
+            {
+              "id": "uninstall",
+              "label": "Uninstalling addictive apps",
+              "icon": "trash"
+            },
+            {
+              "id": "browser_only",
+              "label": "Using Browser only version",
+              "icon": "browser"
+            },
+            {
+              "id": "digital_detox",
+              "label": "Digital Detox",
+              "icon": "meditation"
+            },
+            {
+              "id": "grayscale",
+              "label": "Grayscale Mode",
+              "icon": "palette"
+            },
+            {
+              "id": "mindset",
+              "label": "Working on Mindset",
+              "icon": "brain"
+            },
+            {
+              "id": "phone_away",
+              "label": "Keeping phone out of reach",
+              "icon": "hand_stop"
+            }
+          ],
+          "button": "Continue"
+        },
+        {
+          "id": "questionnaire_frequency",
+          "type": "survey",
+          "progress": 0.85,
+          "title": "Speaking of activity,",
+          "question": "How often do you currently exercise?",
+          "subtitle": "Choose one",
+          "options": [
+            {
+              "id": "never",
+              "label": "Never",
+              "icon": "person_standing"
+            },
+            {
+              "id": "1_3_week",
+              "label": "1-3 times per week",
+              "icon": "person_walking"
+            },
+            {
+              "id": "3_5_week",
+              "label": "3-5 times per week",
+              "icon": "person_running"
+            },
+            {
+              "id": "everyday",
+              "label": "Every day",
+              "icon": "person_exercise"
+            }
+          ]
+        },
+        {
+          "id": "reminder_setup",
+          "type": "configuration",
+          "title": "What is the best time for you to Exercise?",
+          "subtitle": "Reminders make it 65% more likely to stick to Pushscroll after 2 week.",
+          "elements": [
+            "iOS-style time picker (hour, minute, AM/PM)",
+            "Skip button",
+            "Set Routine button"
+          ],
+          "default_time": "09:23 PM"
+        },
+        {
+          "id": "exercise_introduction_scroll",
+          "type": "tutorial",
+          "elements": [
+            "Illustration: Phone with hand scrolling (orange gradient)",
+            "Icon: App icon with '-0 min'",
+            "Title: 'Scroll'",
+            "Description: 'You can use your saved up Screen Time any time.'",
+            "Continue button"
+          ]
+        },
+        {
+          "id": "exercise_introduction_push",
+          "type": "tutorial",
+          "elements": [
+            "Illustration: Person in plank position (cyan gradient)",
+            "Icon: App icon with '+0 min'",
+            "Title: 'Push'",
+            "Description: 'In Pushscroll, you save up Screen Time by exercising whenever you want.'",
+            "Continue button"
+          ]
+        },
+        {
+          "id": "quitting_psychology",
+          "type": "education",
+          "content": {
+            "header": "5-star rating with laurels",
+            "headline": "We know that Quitting is hard.",
+            "principle": "Science agrees - the best method is to Replace.",
+            "question": "And what better replacement than Exercise?",
+            "citation": "Backed by longitudinal studies, systematic reviews and behavioral science experts."
+          }
+        },
+        {
+          "id": "exercise_selection",
+          "type": "tutorial",
+          "title": "Try out your favourite Exercise from below!",
+          "subtitle": "You can also skip this",
+          "badge": "Earn your first minutes!",
+          "exercises": [
+            {
+              "id": "pushups",
+              "name": "Push-ups",
+              "icon": "pushup_icon",
+              "arrow": true
+            },
+            {
+              "id": "squats",
+              "name": "Squats",
+              "icon": "squat_icon",
+              "arrow": true
+            }
+          ],
+          "footer": "The video won't leave your device.",
+          "button": "Try later"
+        }
+      ]
+    },
+    "exercise_detection": {
+      "technology": "Google ML Kit + TensorFlow Lite",
+      "processing": "on_device",
+      "exercises": [
+        {
+          "id": "pushups",
+          "name": "Push-ups",
+          "key_points": ["left_shoulder", "right_shoulder", "left_elbow", "right_elbow", "left_wrist", "right_wrist"],
+          "validation": {
+            "elbow_angle_range": [80, 100],
+            "body_alignment": "straight_line",
+            "min_depth": 90,
+            "tempo_range_ms": [800, 2000]
+          },
+          "rep_to_minute_ratio": 1
+        },
+        {
+          "id": "squats",
+          "name": "Squats",
+          "key_points": ["left_hip", "right_hip", "left_knee", "right_knee", "left_ankle", "right_ankle"],
+          "validation": {
+            "knee_angle_range": [80, 100],
+            "hip_depth": "below_parallel",
+            "back_angle": "upright",
+            "tempo_range_ms": [1000, 2500]
+          },
+          "rep_to_minute_ratio": 1
+        }
+      ],
+      "camera": {
+        "required": true,
+        "resolution": "720p",
+        "fps": 30,
+        "facing": "front"
+      },
+      "ui": {
+        "elements": [
+          "Camera preview (full screen)",
+          "Skeleton overlay",
+          "Rep counter (center)",
+          "Form feedback (top)",
+          "Pause button",
+          "Exit button"
+        ],
+        "feedback_messages": [
+          "Perfect form! Keep going!",
+          "Go deeper",
+          "Slow down",
+          "Keep your back straight",
+          "Great job!",
+          "Almost there!"
+        ]
+      }
+    },
+    "app_blocking": {
+      "mechanism": "time_bank_system",
+      "platforms": {
+        "android": {
+          "api": "UsageStatsManager",
+          "service": "AccessibilityService",
+          "blocking_method": "overlay",
+          "permissions": [
+            "PACKAGE_USAGE_STATS",
+            "SYSTEM_ALERT_WINDOW",
+            "BIND_ACCESSIBILITY_SERVICE"
+          ]
+        },
+        "ios": {
+          "api": "ScreenTime",
+          "framework": "FamilyControls",
+          "blocking_method": "system_limit",
+          "permissions": [
+            "FamilyControls"
+          ]
+        }
+      },
+      "time_bank": {
+        "initial_balance": 0,
+        "earn_rate": "1_rep_1_minute",
+        "spend_rate": "1_minute_per_minute",
+        "display_format": "±X min",
+        "negative_allowed": false
+      },
+      "blocking_screen": {
+        "title": "Out of time!",
+        "message": "Do [X] exercise to unlock [App Name]",
+        "cta": "Start Exercise",
+        "background": "app_screenshot_blurred"
+      }
+    },
+    "dashboard": {
+      "components": [
+        {
+          "id": "time_balance",
+          "type": "hero_card",
+          "display": "large_number",
+          "unit": "minutes",
+          "color_positive": "#00FF94",
+          "color_negative": "#FF6B35"
+        },
+        {
+          "id": "today_summary",
+          "type": "stats_row",
+          "metrics": [
+            {
+              "label": "Minutes Earned",
+              "icon": "trending_up",
+              "color": "#00FF94"
+            },
+            {
+              "label": "Minutes Used",
+              "icon": "trending_down",
+              "color": "#FF6B35"
+            },
+            {
+              "label": "Exercises Done",
+              "icon": "activity",
+              "color": "#0080FF"
+            }
+          ]
+        },
+        {
+          "id": "blocked_apps",
+          "type": "app_list",
+          "display": "horizontal_scroll",
+          "shows": ["app_icon", "app_name", "status_indicator"]
+        },
+        {
+          "id": "exercise_button",
+          "type": "fab",
+          "position": "bottom_center",
+          "icon": "plus",
+          "action": "navigate_to_exercise_selection"
+        },
+        {
+          "id": "streak_tracker",
+          "type": "card",
+          "shows": ["current_streak", "longest_streak", "calendar_heatmap"]
+        },
+        {
+          "id": "progress_chart",
+          "type": "line_chart",
+          "timeframes": ["daily", "weekly", "monthly"],
+          "metrics": ["minutes_earned", "minutes_used", "net_balance"]
+        }
+      ]
+    },
+    "notifications": {
+      "types": [
+        {
+          "id": "reminder",
+          "trigger": "scheduled_time",
+          "title": "Time to exercise!",
+          "body": "Earn screen time with a quick workout",
+          "action": "open_exercise_screen"
+        },
+        {
+          "id": "low_balance",
+          "trigger": "balance_below_threshold",
+          "threshold": 10,
+          "title": "Running low on time",
+          "body": "You have {X} minutes left. Exercise to earn more!",
+          "action": "open_exercise_screen"
+        },
+        {
+          "id": "achievement",
+          "trigger": "milestone_reached",
+          "title": "Achievement unlocked!",
+          "body": "{achievement_name}",
+          "action": "open_achievements"
+        },
+        {
+          "id": "streak",
+          "trigger": "daily_exercise_completed",
+          "title": "Streak maintained!",
+          "body": "You're on a {X} day streak. Keep it going!",
+          "action": "open_dashboard"
+        }
+      ]
+    }
+  },
+  "technical_stack": {
+    "framework": "Flutter 3.16+",
+    "dart_version": "3.2+",
+    "dependencies": {
+      "ui_animation": [
+        "flutter_animate: ^4.5.0",
+        "lottie: ^3.0.0",
+        "shimmer: ^3.0.0",
+        "smooth_page_indicator: ^1.1.0"
+      ],
+      "camera_ml": [
+        "camera: ^0.10.0",
+        "google_ml_kit: ^0.16.0",
+        "tflite_flutter: ^0.10.0"
+      ],
+      "permissions_system": [
+        "permission_handler: ^11.0.0",
+        "app_usage: ^2.0.0",
+        "device_info_plus: ^9.0.0",
+        "battery_plus: ^5.0.0"
+      ],
+      "storage": [
+        "shared_preferences: ^2.2.0",
+        "sqflite: ^2.3.0",
+        "hive: ^2.2.3"
+      ],
+      "state_management": [
+        "provider: ^6.1.0",
+        "riverpod: ^2.4.0"
+      ],
+      "monetization": [
+        "in_app_purchase: ^3.1.0"
+      ],
+      "firebase": [
+        "firebase_core: ^2.24.0",
+        "firebase_analytics: ^10.8.0",
+        "firebase_auth: ^4.16.0"
+      ],
+      "utilities": [
+        "intl: ^0.18.0",
+        "url_launcher: ^6.2.0",
+        "package_info_plus: ^5.0.0",
+        "connectivity_plus: ^5.0.0"
+      ]
+    },
+    "architecture": {
+      "pattern": "MVVM",
+      "state_management": "Provider or Riverpod",
+      "navigation": "GoRouter",
+      "dependency_injection": "Provider or GetIt",
+      "folder_structure": {
+        "lib": {
+          "core": ["constants", "theme", "utils", "extensions"],
+          "data": ["models", "repositories", "services", "sources"],
+          "domain": ["entities", "usecases"],
+          "presentation": {
+            "screens": ["onboarding", "dashboard", "exercise", "settings"],
+            "widgets": ["common", "specific"],
+            "providers": ["state_providers"]
+          }
+        }
+      }
+    }
+  },
+  "data_models": {
+    "user_profile": {
+      "id": "string",
+      "email": "string",
+      "display_name": "string",
+      "join_date": "datetime",
+      "subscription_status": "enum[trial, active, expired, cancelled]",
+      "subscription_plan": "enum[monthly, yearly]",
+      "subscription_end_date": "datetime",
+      "blocked_apps": "list<string>",
+      "exercise_frequency_goal": "enum[never, 1-3_week, 3-5_week, everyday]",
+      "reminder_time": "time",
+      "reminder_enabled": "boolean",
+      "total_minutes_earned": "integer",
+      "total_minutes_used": "integer",
+      "current_streak": "integer",
+      "longest_streak": "integer",
+      "created_at": "datetime",
+      "updated_at": "datetime"
+    },
+    "exercise_session": {
+      "id": "string",
+      "user_id": "string",
+      "exercise_type": "enum[pushups, squats]",
+      "start_time": "datetime",
+      "end_time": "datetime",
+      "reps_completed": "integer",
+      "minutes_earned": "integer",
+      "average_form_score": "double",
+      "reps_data": "list<rep_data>",
+      "video_path": "string (local only)",
+      "created_at": "datetime"
+    },
+    "rep_data": {
+      "rep_number": "integer",
+      "timestamp": "datetime",
+      "form_score": "double",
+      "key_angles": "map<string, double>",
+      "feedback": "string"
+    },
+    "app_usage_record": {
+      "id": "string",
+      "user_id": "string",
+      "app_package": "string",
+      "app_name": "string",
+      "date": "date",
+      "minutes_used": "integer",
+      "times_opened": "integer",
+      "sessions": "list<usage_session>",
+      "created_at": "datetime"
+    },
+    "usage_session": {
+      "start_time": "datetime",
+      "end_time": "datetime",
+      "duration_minutes": "integer"
+    },
+    "time_bank_transaction": {
+      "id": "string",
+      "user_id": "string",
+      "type": "enum[earned, spent]",
+      "amount": "integer",
+      "source": "string",
+      "description": "string",
+      "timestamp": "datetime"
+    },
+    "achievement": {
+      "id": "string",
+      "title": "string",
+      "description": "string",
+      "icon": "string",
+      "requirement": "map<string, dynamic>",
+      "reward_minutes": "integer",
+      "unlocked": "boolean",
+      "unlocked_at": "datetime"
+    }
+  },
+  "ui_design": {
+    "color_palette": {
+      "primary": "#0080FF",
+      "primary_light": "#00D4FF",
+      "secondary": "#1A2B4A",
+      "background_dark": "#0A1628",
+      "success": "#00FF94",
+      "warning": "#FF6B35",
+      "error": "#FF3B30",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#8B9AA7",
+      "card_background": "#1C2D45E6",
+      "overlay": "#00000080"
+    },
+    "gradients": {
+      "primary": "linear-gradient(135deg, #0080FF 0%, #00D4FF 100%)",
+      "background": "linear-gradient(180deg, #0A1628 0%, #1A2B4A 100%)",
+      "card": "linear-gradient(135deg, #1C2D45 0%, #2A3F5F 100%)",
+      "success": "linear-gradient(135deg, #00FF94 0%, #00D4FF 100%)",
+      "warning": "linear-gradient(135deg, #FF6B35 0%, #FF8E53 100%)"
+    },
+    "typography": {
+      "font_family": {
+        "ios": "SF Pro",
+        "android": "Roboto",
+        "fallback": "system"
+      },
+      "sizes": {
+        "h1": 32,
+        "h2": 24,
+        "h3": 20,
+        "h4": 18,
+        "body": 16,
+        "caption": 14,
+        "small": 12
+      },
+      "weights": {
+        "bold": 700,
+        "semibold": 600,
+        "medium": 500,
+        "regular": 400,
+        "light": 300
+      }
+    },
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "xxl": 48
+    },
+    "border_radius": {
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "circle": 999
+    },
+    "shadows": {
+      "sm": "0 2px 4px rgba(0,0,0,0.1)",
+      "md": "0 4px 8px rgba(0,0,0,0.2)",
+      "lg": "0 8px 16px rgba(0,0,0,0.3)",
+      "xl": "0 12px 24px rgba(0,0,0,0.4)"
+    },
+    "animations": {
+      "duration": {
+        "fast": 200,
+        "normal": 300,
+        "slow": 500
+      },
+      "curves": {
+        "ease_in": "cubic-bezier(0.4, 0.0, 1, 1)",
+        "ease_out": "cubic-bezier(0.0, 0.0, 0.2, 1)",
+        "ease_in_out": "cubic-bezier(0.4, 0.0, 0.2, 1)"
+      }
+    }
+  },
+  "permissions": {
+    "android": {
+      "manifest": [
+        "android.permission.CAMERA",
+        "android.permission.PACKAGE_USAGE_STATS",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.BIND_ACCESSIBILITY_SERVICE",
+        "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ],
+      "special_permissions": [
+        {
+          "name": "Usage Stats",
+          "code": "PACKAGE_USAGE_STATS",
+          "reason": "Track app usage to enforce screen time limits",
+          "user_facing": "App usage access"
+        },
+        {
+          "name": "Display over apps",
+          "code": "SYSTEM_ALERT_WINDOW",
+          "reason": "Show blocking screen when time runs out",
+          "user_facing": "Display over other apps"
+        },
+        {
+          "name": "Accessibility",
+          "code": "BIND_ACCESSIBILITY_SERVICE",
+          "reason": "Detect when blocked apps are opened",
+          "user_facing": "Accessibility service"
+        },
+        {
+          "name": "Battery optimization",
+          "code": "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+          "reason": "Keep service running in background",
+          "user_facing": "Disable battery optimization"
+        }
+      ]
+    },
+    "ios": {
+      "info_plist": [
+        {
+          "key": "NSCameraUsageDescription",
+          "value": "Camera is used to detect and count your exercises"
+        },
+        {
+          "key": "NSMotionUsageDescription",
+          "value": "Motion sensors help verify exercise completion"
+        },
+        {
+          "key": "NSUserTrackingUsageDescription",
+          "value": "This helps us provide personalized features"
+        }
+      ],
+      "capabilities": [
+        "FamilyControls"
+      ]
+    }
+  },
+  "monetization": {
+    "pricing": {
+      "currency": "INR",
+      "plans": [
+        {
+          "id": "trial",
+          "name": "7-Day Free Trial",
+          "price": 0,
+          "duration_days": 7,
+          "features": "all"
+        },
+        {
+          "id": "monthly",
+          "name": "Monthly",
+          "price": 990,
+          "billing_period": "month",
+          "features": "all"
+        },
+        {
+          "id": "yearly",
+          "name": "Yearly",
+          "price": 2900,
+          "monthly_equivalent": 241.66,
+          "billing_period": "year",
+          "discount": "70%",
+          "features": "all"
+        }
+      ]
+    },
+    "premium_features": [
+      "Unlimited app blocking",
+      "AI exercise detection",
+      "Advanced analytics",
+      "Custom exercise routines",
+      "No advertisements",
+      "Priority support",
+      "Family sharing"
+    ],
+    "promotional_offers": [
+      {
+        "type": "one_time",
+        "discount": 80,
+        "title": "80% OFF FOREVER",
+        "trigger": "onboarding_completion",
+        "expiry": "session_end"
+      }
+    ],
+    "in_app_products": {
+      "android": {
+        "monthly": "pushscroll_monthly_990",
+        "yearly": "pushscroll_yearly_2900"
+      },
+      "ios": {
+        "monthly": "pushscroll.monthly.990",
+        "yearly": "pushscroll.yearly.2900"
+      }
+    }
+  },
+  "analytics": {
+    "events": {
+      "onboarding": [
+        "onboarding_started",
+        "subscription_screen_viewed",
+        "plan_selected",
+        "trial_started",
+        "permissions_granted",
+        "apps_selected",
+        "questionnaire_completed",
+        "onboarding_completed",
+        "onboarding_abandoned"
+      ],
+      "exercise": [
+        "exercise_started",
+        "exercise_completed",
+        "exercise_abandoned",
+        "rep_counted",
+        "form_feedback_given",
+        "minutes_earned"
+      ],
+      "app_usage": [
+        "blocked_app_opened",
+        "time_expired",
+        "app_unlocked",
+        "minutes_spent"
+      ],
+      "engagement": [
+        "daily_streak_continued",
+        "streak_broken",
+        "achievement_unlocked",
+        "notification_received",
+        "notification_clicked"
+      ],
+      "monetization": [
+        "subscription_purchased",
+        "subscription_renewed",
+        "subscription_cancelled",
+        "trial_converted",
+        "trial_expired"
+      ]
+    },
+    "user_properties": [
+      "subscription_status",
+      "subscription_plan",
+      "days_since_install",
+      "total_exercises_completed",
+      "average_daily_minutes_earned",
+      "current_streak",
+      "blocked_apps_count",
+      "preferred_exercise_type",
+      "onboarding_completed"
+    ],
+    "metrics": {
+      "user_engagement": [
+        "daily_active_users",
+        "weekly_active_users",
+        "monthly_active_users",
+        "session_duration",
+        "sessions_per_day"
+      ],
+      "exercise": [
+        "exercises_per_day",
+        "exercise_completion_rate",
+        "average_reps_per_session",
+        "minutes_earned_per_day",
+        "form_accuracy_score"
+      ],
+      "app_blocking": [
+        "screen_time_reduction_percent",
+        "blocked_app_open_attempts",
+        "average_time_balance",
+        "minutes_used_per_day"
+      ],
+      "retention": [
+        "day_1_retention",
+        "day_7_retention",
+        "day_30_retention",
+        "day_90_retention"
+      ],
+      "monetization": [
+        "trial_to_paid_conversion",
+        "monthly_recurring_revenue",
+        "average_revenue_per_user",
+        "churn_rate",
+        "lifetime_value"
+      ]
+    }
+  },
+  "testing": {
+    "unit_tests": [
+      "time_bank_calculations",
+      "exercise_counting_logic",
+      "subscription_validation",
+      "data_model_serialization",
+      "utility_functions"
+    ],
+    "integration_tests": [
+      "camera_ml_integration",
+      "app_blocking_service",
+      "database_operations",
+      "in_app_purchase_flow",
+      "notification_system"
+    ],
+    "widget_tests": [
+      "onboarding_screens",
+      "exercise_session_ui",
+      "dashboard_widgets",
+      "settings_screens"
+    ],
+    "e2e_tests": [
+      "complete_onboarding_flow",
+      "exercise_to_unlock_flow",
+      "subscription_purchase_flow",
+      "settings_configuration"
+    ],
+    "manual_testing": [
+      {
+        "category": "device_compatibility",
+        "scenarios": [
+          "Various screen sizes (small, medium, large)",
+          "Different Android versions (8.0 to 14)",
+          "Different iOS versions (14.0 to 17)",
+          "Low-end vs high-end devices"
+        ]
+      },
+      {
+        "category": "camera_ml",
+        "scenarios": [
+          "Various lighting conditions (bright, dim, backlit)",
+          "Different camera angles",
+          "Various body types and sizes",
+          "Clothing variations (loose vs tight)"
+        ]
+      },
+      {
+        "category": "performance",
+        "scenarios": [
+          "Battery drain during extended use",
+          "Memory usage monitoring",
+          "App blocking reliability",
+          "Background service stability"
+        ]
+      }
+    ]
+  },
+  "development_phases": {
+    "phase_1_mvp": {
+      "duration_weeks": "4-6",
+      "features": [
+        "Basic onboarding flow (5 key screens)",
+        "Subscription integration (trial only)",
+        "Single exercise detection (pushups)",
+        "Simple app blocking (1-2 apps)",
+        "Time bank system",
+        "Basic dashboard"
+      ],
+      "deliverables": [
+        "Functional Android app",
+        "Core exercise detection working",
+        "App blocking MVP",
+        "Basic analytics integration"
+      ]
+    },
+    "phase_2_enhancement": {
+      "duration_weeks": "4-6",
+      "features": [
+        "Complete onboarding (all screens)",
+        "Multiple exercise types (pushups, squats)",
+        "Advanced ML accuracy improvements",
+        "Block multiple apps",
+        "Notifications system",
+        "Analytics dashboard",
+        "Achievements system",
+        "iOS version"
+      ],
+      "deliverables": [
+        "Production-ready Android app",
+        "Beta iOS app",
+        "Improved exercise accuracy",
+        "Full analytics dashboard"
+      ]
+    },
+    "phase_3_polish": {
+      "duration_weeks": "2-4",
+      "features": [
+        "Performance optimization",
+        "UI/UX refinements",
+        "Bug fixes from beta testing",
+        "A/B testing implementation",
+        "Advanced animations",
+        "Social features (leaderboards)",
+        "Marketing integrations"
+      ],
+      "deliverables": [
+        "App Store launch",
+        "Play Store launch",
+        "Marketing materials",
+        "Documentation"
+      ]
+    }
+  },
+  "success_metrics": {
+    "primary_kpis": {
+      "user_retention": {
+        "day_1": ">40%",
+        "day_7": ">30%",
+        "day_30": ">20%",
+        "day_90": ">10%"
+      },
+      "exercise_completion": {
+        "target": ">70%",
+        "description": "Percentage of started exercises that are completed"
+      },
+      "screen_time_reduction": {
+        "target": "2+ hours/day",
+        "description": "Average daily screen time reduction for blocked apps"
+      },
+      "subscription_conversion": {
+        "trial_to_paid": ">5%",
+        "description": "Percentage of trial users who convert to paid"
+      }
+    },
+    "secondary_kpis": {
+      "exercise_accuracy": ">90%",
+      "app_response_time": "<2 seconds",
+      "crash_free_rate": ">99%",
+      "user_rating": ">4.5 stars",
+      "daily_exercise_rate": ">60%"
+    }
+  },
+  "competitive_advantages": [
+    "AI-powered exercise detection (no manual input)",
+    "Gamification that converts addiction into fitness",
+    "Proven psychological principles (habit replacement)",
+    "Privacy-first (all processing on-device)",
+    "Beautiful, modern UI/UX",
+    "Science-backed approach",
+    "Instant gratification (immediate rewards)",
+    "Customizable and flexible"
+  ],
+  "future_roadmap": {
+    "phase_4_expansion": {
+      "timeline": "3-6 months post-launch",
+      "features": [
+        {
+          "name": "Additional Exercises",
+          "items": ["Planks", "Jumping jacks", "Burpees", "Mountain climbers", "Yoga poses"]
+        },
+        {
+          "name": "Social Features",
+          "items": ["Friend challenges", "Leaderboards", "Community groups", "Share achievements"]
+        },
+        {
+          "name": "Wearable Integration",
+          "items": ["Apple Watch", "Fitbit", "Garmin", "Heart rate monitoring"]
+        },
+        {
+          "name": "Advanced Personalization",
+          "items": ["Custom exercise plans", "Adaptive difficulty", "Personal trainer AI", "Goal setting"]
+        }
+      ]
+    },
+    "phase_5_scaling": {
+      "timeline": "6-12 months post-launch",
+      "features": [
+        {
+          "name": "Enterprise Features",
+          "items": ["Team plans", "Corporate wellness", "Admin dashboard", "Reporting"]
+        },
+        {
+          "name": "Content Expansion",
+          "items": ["Video tutorials", "Nutrition tips", "Meditation exercises", "Sleep tracking"]
+        },
+        {
+          "name": "Platform Expansion",
+          "items": ["Web dashboard", "Smart TV app", "Tablet optimization"]
+        },
+        {
+          "name": "Monetization Expansion",
+          "items": ["Premium content", "Personal coaching", "Branded partnerships", "Affiliate program"]
+        }
+      ]
+    }
+  },
+  "risks_and_mitigations": {
+    "technical_risks": [
+      {
+        "risk": "ML model accuracy issues",
+        "impact": "high",
+        "mitigation": "Extensive testing, multiple model versions, fallback to manual counting, continuous training with user data"
+      },
+      {
+        "risk": "App blocking circumvention",
+        "impact": "high",
+        "mitigation": "Multiple blocking layers, system-level integration, regular security updates, community reporting"
+      },
+      {
+        "risk": "Battery drain",
+        "impact": "medium",
+        "mitigation": "Optimize camera usage, efficient background services, power management options, user controls"
+      },
+      {
+        "risk": "Privacy concerns",
+        "impact": "high",
+        "mitigation": "On-device processing, clear privacy policy, no video uploads, transparent data practices"
+      }
+    ],
+    "business_risks": [
+      {
+        "risk": "Low conversion rates",
+        "impact": "high",
+        "mitigation": "A/B testing, optimize onboarding, improve value proposition, flexible pricing"
+      },
+      {
+        "risk": "High churn rate",
+        "impact": "high",
+        "mitigation": "Engagement features, push notifications, achievements, community building"
+      },
+      {
+        "risk": "Platform policy violations",
+        "impact": "critical",
+        "mitigation": "Stay updated with policies, legal review, alternative blocking methods, user consent"
+      }
+    ]
+  },
+  "compliance_and_legal": {
+    "privacy": {
+      "gdpr_compliance": true,
+      "data_retention": "Users can delete data anytime",
+      "data_export": "JSON format available on request",
+      "third_party_sharing": "None without explicit consent",
+      "encryption": "AES-256 for local storage, TLS 1.3 for network"
+    },
+    "terms_of_service": {
+      "age_requirement": "13+ (with parental consent), 18+ without",
+      "refund_policy": "7-day money-back guarantee",
+      "subscription_terms": "Auto-renewal, cancel anytime",
+      "usage_limits": "Reasonable use, no abuse of service"
+    },
+    "health_disclaimers": [
+      "Not medical advice",
+      "Consult doctor before starting exercise program",
+      "Stop if you feel pain or discomfort",
+      "App is not a substitute for professional guidance"
+    ]
+  },
+  "support_and_documentation": {
+    "user_support": {
+      "channels": ["In-app chat", "Email", "FAQ", "Video tutorials"],
+      "response_time": "< 24 hours for premium, < 48 hours for free",
+      "languages": ["English", "Hindi", "Spanish", "Portuguese"]
+    },
+    "documentation": {
+      "user_guides": [
+        "Getting started guide",
+        "Exercise form tutorials",
+        "App blocking setup",
+        "Troubleshooting common issues"
+      ],
+      "developer_docs": [
+        "Architecture overview",
+        "API documentation",
+        "Database schema",
+        "Deployment guide"
+      ]
+    }
+  },
+  "marketing_strategy": {
+    "target_audience": {
+      "primary": "Ages 18-35, smartphone users with screen time concerns, fitness-curious",
+      "secondary": "Ages 35-50, parents wanting healthier phone habits",
+      "tertiary": "Fitness enthusiasts, productivity seekers"
+    },
+    "channels": [
+      {
+        "name": "Social Media",
+        "platforms": ["Instagram", "TikTok", "YouTube", "Twitter"],
+        "content": ["Before/after transformations", "Exercise tips", "User testimonials"]
+      },
+      {
+        "name": "App Store Optimization",
+        "focus": ["Keywords: phone addiction, screen time, fitness", "Screenshots showcasing value", "Video preview"]
+      },
+      {
+        "name": "Content Marketing",
+        "types": ["Blog posts on phone addiction", "Scientific studies", "Success stories"]
+      },
+      {
+        "name": "Influencer Partnerships",
+        "focus": ["Fitness influencers", "Productivity coaches", "Mental health advocates"]
+      },
+      {
+        "name": "Paid Advertising",
+        "platforms": ["Google Ads", "Facebook/Instagram Ads", "TikTok Ads"],
+        "budget_allocation": "60% acquisition, 40% retargeting"
+      }
+    ],
+    "launch_strategy": {
+      "pre_launch": [
+        "Build waitlist (landing page)",
+        "Beta tester program",
+        "Press kit preparation",
+        "Influencer outreach"
+      ],
+      "launch": [
+        "Product Hunt launch",
+        "Press release",
+        "Social media campaign",
+        "Limited-time discount"
+      ],
+      "post_launch": [
+        "User testimonial collection",
+        "Case studies",
+        "Continuous optimization",
+        "Community building"
+      ]
+    }
+  },
+  "implementation_checklist": {
+    "setup": [
+      "Initialize Flutter project",
+      "Setup Firebase project",
+      "Configure Android/iOS signing",
+      "Setup CI/CD pipeline",
+      "Create development/staging/production environments"
+    ],
+    "core_features": [
+      "Implement onboarding screens",
+      "Integrate camera and ML Kit",
+      "Build exercise detection algorithm",
+      "Create time bank system",
+      "Implement app blocking service",
+      "Build dashboard UI",
+      "Add notification system",
+      "Integrate in-app purchases"
+    ],
+    "testing": [
+      "Write unit tests (>80% coverage)",
+      "Write integration tests",
+      "Perform manual testing on devices",
+      "Conduct beta testing (50+ users)",
+      "Fix critical bugs",
+      "Performance optimization"
+    ],
+    "deployment": [
+      "Prepare app store assets",
+      "Write compelling app descriptions",
+      "Create preview videos",
+      "Submit to Play Store",
+      "Submit to App Store",
+      "Setup analytics and monitoring",
+      "Prepare support documentation"
+    ]
+  },
+  "key_differentiators": {
+    "vs_screen_time_apps": "Provides positive replacement habit, not just restrictions",
+    "vs_fitness_apps": "Built-in motivation system through app access rewards",
+    "vs_habit_trackers": "Enforces habits through immediate consequences/rewards",
+    "unique_value": "Only app that combines AI fitness tracking with screen time management in a gamified system"
+  }
+}

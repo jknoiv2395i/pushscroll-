@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pushscroll</string>
+    <string name="accessibility_service_description">Pushscroll uses accessibility services to help you manage your screen time by blocking distracting apps and encouraging healthy exercise habits.</string>
+</resources>
